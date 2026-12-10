@@ -118,17 +118,19 @@ footer{border-top:1px solid var(--border);padding:28px 0 44px;color:var(--muted)
         <svg width="150" height="150" viewBox="0 0 36 36"><rect width="36" height="36" rx="9" fill="rgba(255,255,255,.14)"/><path d="M11 9h14v18l-2.5-1.6L20 27l-2.5-1.6L15 27l-2.5-1.6L11 27z" fill="none" stroke="#fff" stroke-width="1.6" stroke-linejoin="round"/><path d="M14.5 14h7M14.5 18h7M14.5 22h4" stroke="#fff" stroke-width="1.6" stroke-linecap="round"/></svg>
       </div>
       <div class="body">
-        <span class="tag">AI · Document processing</span>
+        <span class="tag">AI · Document processing · Business analytics</span>
         <h3>Invoice Intelligence</h3>
-        <p>An end-to-end AI pipeline that reads invoices from PDFs, phone photos and CSVs, extracts every field with an LLM, stores them in Postgres and answers spending questions in plain English.</p>
+        <p>An end-to-end AI pipeline that reads invoices from PDFs, phone photos and CSVs, extracts every field with an LLM, stores them in Postgres, and turns them into business insights: where the money goes, which products sell, and which product earns back its marketing budget.</p>
         <ul>
           <li>Structured extraction with LangChain + Gemini, validated against a typed schema</li>
+          <li>Tags each invoice as a sale or a purchase, with spending categories and normalised product names, all from one LLM call</li>
+          <li>Insights page: spending by category, duplicate and unusual bills, sales by product, and marketing ROI per product, computed in pandas and covered by tests</li>
           <li>RAG question answering, with totals computed in SQL for accuracy</li>
           <li>Telegram bot, Streamlit dashboard and Flask REST API over one shared core</li>
           <li>Model fallback, retry with backoff, and a database fallback for free-tier reliability</li>
         </ul>
         <div class="chips">
-          <span class="chip">Python</span><span class="chip">LangChain</span><span class="chip">Gemini</span><span class="chip">RAG</span><span class="chip">OCR</span><span class="chip">Postgres</span><span class="chip">Streamlit</span><span class="chip">Flask</span>
+          <span class="chip">Python</span><span class="chip">LangChain</span><span class="chip">Gemini</span><span class="chip">RAG</span><span class="chip">pandas</span><span class="chip">OCR</span><span class="chip">Postgres</span><span class="chip">Streamlit</span><span class="chip">Flask</span>
         </div>
         <div class="btns">
           <a class="btn primary" href="https://smart-invoice-ocr.streamlit.app/">Live demo</a>
@@ -145,10 +147,10 @@ footer{border-top:1px solid var(--border);padding:28px 0 44px;color:var(--muted)
     <h2>Skills</h2>
     <div class="skills">
       <div class="skill"><b>AI / LLM</b><span>LangChain, Google Gemini, structured output, RAG, embeddings, prompt design</span></div>
-      <div class="skill"><b>Python</b><span>Pydantic, pandas, SQLAlchemy, async (python-telegram-bot)</span></div>
+      <div class="skill"><b>Python</b><span>Pydantic, pandas, SQLAlchemy, pytest, async (python-telegram-bot)</span></div>
       <div class="skill"><b>Documents</b><span>Tesseract OCR, PyMuPDF, PDF / image / CSV processing</span></div>
       <div class="skill"><b>Backend & data</b><span>Flask REST APIs, PostgreSQL (Neon), SQLite</span></div>
-      <div class="skill"><b>Apps & UI</b><span>Streamlit dashboards, Telegram bots, HTML/CSS</span></div>
+      <div class="skill"><b>Apps & UI</b><span>Streamlit dashboards, Altair charts, Telegram bots, HTML/CSS</span></div>
       <div class="skill"><b>Tools</b><span>Git & GitHub, GitHub Pages, Streamlit Community Cloud</span></div>
     </div>
   </div>
